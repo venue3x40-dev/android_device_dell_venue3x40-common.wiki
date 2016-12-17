@@ -36,9 +36,6 @@
       <remove-project name="CyanogenMod/android_hardware_intel_img_psb_video" />
       <project path="hardware/intel/img/psb_video" name="santos10-dev/android_hardware_intel_img_psb_video" remote="github" revision="stable/cm-13.0-ZNH5Y" />
 
-      <remove-project name="CyanogenMod/android_packages_apps_SetupWizard" />
-      <project path="packages/apps/SetupWizard" name="santos10-dev/android_packages_apps_SetupWizard" remote="github" revision="stable/cm-13.0-ZNH5Y" />
-
       <remove-project name="CyanogenMod/android_system_core" />
       <project path="system/core" name="santos10-dev/android_system_core" remote="github" revision="stable/cm-13.0-ZNH5Y" />
 
