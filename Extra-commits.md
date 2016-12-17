@@ -52,9 +52,6 @@
     450eeb3 Add clovertrail support (based on the tree at 686e11709b57bc57ee94c3166f187fec959fd43b)
     e6d79d0 Cleanup pvr_drv_video makefile
 
-    --- packages/apps/SetupWizard
-    d441b66 GmsAccount: If there's no network and FRP isn't enforcing, skip GMS
-
     --- system/core
     *a0a1b14 Revert "Allow native bridge to work without a code cache"
     *62ca4fe Create mixins configuration for app compatibility enhancement feature
