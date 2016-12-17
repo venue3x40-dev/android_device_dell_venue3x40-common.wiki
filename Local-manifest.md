@@ -42,6 +42,10 @@
       <remove-project name="CyanogenMod/android_system_core" />
       <project path="system/core" name="santos10-dev/android_system_core" remote="github" revision="stable/cm-13.0-ZNH5Y" />
 
+    <!-- Dependencies -->
+
+      <project path="external/stlport" name="CyanogenMod/android_external_stlport" remote="github" revision="stable/cm-13.0-ZNH5Y" />
+
     <!-- Device projects -->
 
       <project path="device/dell/venue3x40-common" name="venue3x40-dev/android_device_dell_venue3x40-common" remote="github" revision="cm-13.0" />
